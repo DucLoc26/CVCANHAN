@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đỗ Đức Lộc | Quản trị & An ninh mạng</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <!-- 1. HEADER & THÔNG TIN LIÊN HỆ -->
+    <header>
+      <h1>Đỗ Đức Lộc</h1>
+      <p class="subtitle">Sinh viên ngành Quản trị & An ninh mạng — Trường Đại học Điện lực (EPU)</p>
+      <div class="links">
+        <a href="mailto:emailcuaban@gmail.com">Email</a> •
+        <a href="https://github.com/username" target="_blank">GitHub</a> •
+        <a href="cv-do-duc-loc.pdf" class="btn-download" download>Tải CV (PDF)</a>
+      </div>
+    </header>
+
+    <!-- 2. GIỚI THIỆU NGẮN -->
+    <section>
+      <h2>Giới thiệu</h2>
+      <p>
+        Sinh viên chuyên ngành Quản trị và An ninh mạng (Lớp D20QTANM1 - EPU), định hướng phát triển theo mảng 
+        <strong>Vận hành & Giám sát An toàn thông tin (SOC / Blue Team)</strong> và <strong>Quản trị Hạ tầng mạng</strong>. 
+        Có nền tảng thực hành tốt trên môi trường Linux, phân tích gói tin mạng và giải quyết các thử thách CTF.
+      </p>
+    </section>
+
+    <!-- 3. KỸ NĂNG CHUYÊN MÔN -->
+    <section>
+      <h2>Kỹ năng kỹ thuật</h2>
+      <ul class="skills-list">
+        <li><strong>Hệ điều hành:</strong> Linux (Ubuntu, Kali Linux — quản trị dòng lệnh, phân quyền, tiến trình), Windows / Windows Server.</li>
+        <li><strong>Mạng máy tính:</strong> Mô hình TCP/IP, Subnetting, VLAN, định tuyến cơ bản (Cisco Packet Tracer, Router TP-Link), phân tích lưu lượng với Wireshark.</li>
+        <li><strong>Công cụ Bảo mật:</strong> Nmap, Netcat, Hydra, Hashcat, Volatility, Ghidra (cơ bản).</li>
+        <li><strong>Lập trình & CSDL:</strong> Python (viết script cơ bản), C/C++, Microsoft SQL Server.</li>
+      </ul>
+    </section>
+
+    <!-- 4. DỰ ÁN THỰC HÀNH & BÀI LAB -->
+    <section>
+      <h2>Dự án & Bài Lab thực hành</h2>
+      
+      <div class="card">
+        <div class="card-header">
+          <h3>Mô hình giám sát lưu lượng và phát hiện rà quét mạng</h3>
+          <span class="tag">Linux • Wireshark • Nmap</span>
+        </div>
+        <p><strong>Mục tiêu:</strong> Mô phỏng hành vi dò quét cổng (Port Scanning) và phân tích dấu vết gói tin bất thường trong mạng nội bộ.</p>
+        <p><strong>Thực hiện:</strong> Dựng lab ảo hóa gồm máy chủ Ubuntu và máy trạm Kali Linux trên VirtualBox; sử dụng Nmap thực hiện các kịch bản quét TCP SYN/Connect và dùng Wireshark lọc, phân tích cờ TCP để nhận diện.</p>
+        <a href="labs/lab-wireshark.html" class="read-more">Xem chi tiết bài Lab & Hình ảnh →</a>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <h3>Thiết kế hạ tầng mạng doanh nghiệp vừa và nhỏ</h3>
+          <span class="tag">Cisco Packet Tracer • VLAN • ACL</span>
+        </div>
+        <p><strong>Mục tiêu:</strong> Phân tách mạng nội bộ theo phòng ban và kiểm soát luồng truy cập giữa các vùng mạng.</p>
+        <p><strong>Thực hiện:</strong> Cấu hình chia VLAN trên Switch, định tuyến Inter-VLAN trên Router và thiết lập danh sách kiểm soát truy cập (Access Control List) chặn truy cập trái phép.</p>
+        <a href="labs/lab-cisco-vlan.html" class="read-more">Xem sơ đồ & Cấu hình →</a>
+      </div>
+    </section>
+
+    <!-- 5. HOẠT ĐỘNG & CTF -->
+    <section>
+      <h2>Hoạt động chuyên môn & CTF</h2>
+      <ul>
+        <li><strong>Câu lạc bộ An ninh mạng EPU:</strong> Thành viên tham gia sinh hoạt chuyên đề, thực hành lab mạng và bảo mật hệ thống.</li>
+        <li><strong>Thực hành CTF (Capture The Flag):</strong> Luyện tập giải các thử thách về Linux (OverTheWire Bandit), Network Forensics và dịch ngược cơ bản (ASIS CTF, CSCV).</li>
+      </ul>
+    </section>
+
+    <footer>
+      <p>Cập nhật lần cuối: 12/2026 • Lưu trữ trên GitHub Pages</p>
+    </footer>
+  </div>
+</body>
+</html>
