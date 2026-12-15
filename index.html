@@ -2,81 +2,206 @@
 <html lang="vi">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Đỗ Đức Lộc | Quản trị & An ninh mạng</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CV | Họ và Tên</title>
+  <meta name="description" content="CV cá nhân của Họ và Tên: giới thiệu, kỹ năng, dự án và thông tin liên hệ.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700&family=Pixelify+Sans:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="container">
-    <!-- 1. HEADER & THÔNG TIN LIÊN HỆ -->
-    <header>
-      <h1>Đỗ Đức Lộc</h1>
-      <p class="subtitle">Sinh viên ngành Quản trị & An ninh mạng — Trường Đại học Điện lực (EPU)</p>
-      <div class="links">
-        <a href="mailto:emailcuaban@gmail.com">Email</a> •
-        <a href="https://github.com/username" target="_blank">GitHub</a> •
-        <a href="cv-do-duc-loc.pdf" class="btn-download" download>Tải CV (PDF)</a>
-      </div>
-    </header>
 
-    <!-- 2. GIỚI THIỆU NGẮN -->
-    <section>
-      <h2>Giới thiệu</h2>
-      <p>
-        Sinh viên chuyên ngành Quản trị và An ninh mạng (Lớp D20QTANM1 - EPU), định hướng phát triển theo mảng 
-        <strong>Vận hành & Giám sát An toàn thông tin (SOC / Blue Team)</strong> và <strong>Quản trị Hạ tầng mạng</strong>. 
-        Có nền tảng thực hành tốt trên môi trường Linux, phân tích gói tin mạng và giải quyết các thử thách CTF.
-      </p>
-    </section>
+  <div class="frame">
 
-    <!-- 3. KỸ NĂNG CHUYÊN MÔN -->
-    <section>
-      <h2>Kỹ năng kỹ thuật</h2>
-      <ul class="skills-list">
-        <li><strong>Hệ điều hành:</strong> Linux (Ubuntu, Kali Linux — quản trị dòng lệnh, phân quyền, tiến trình), Windows / Windows Server.</li>
-        <li><strong>Mạng máy tính:</strong> Mô hình TCP/IP, Subnetting, VLAN, định tuyến cơ bản (Cisco Packet Tracer, Router TP-Link), phân tích lưu lượng với Wireshark.</li>
-        <li><strong>Công cụ Bảo mật:</strong> Nmap, Netcat, Hydra, Hashcat, Volatility, Ghidra (cơ bản).</li>
-        <li><strong>Lập trình & CSDL:</strong> Python (viết script cơ bản), C/C++, Microsoft SQL Server.</li>
-      </ul>
-    </section>
+    <!-- Nền sao: canvas được vẽ bởi script.js -->
+    <div class="bg" aria-hidden="true">
+      <canvas id="stars"></canvas>
+    </div>
 
-    <!-- 4. DỰ ÁN THỰC HÀNH & BÀI LAB -->
-    <section>
-      <h2>Dự án & Bài Lab thực hành</h2>
-      
-      <div class="card">
-        <div class="card-header">
-          <h3>Mô hình giám sát lưu lượng và phát hiện rà quét mạng</h3>
-          <span class="tag">Linux • Wireshark • Nmap</span>
-        </div>
-        <p><strong>Mục tiêu:</strong> Mô phỏng hành vi dò quét cổng (Port Scanning) và phân tích dấu vết gói tin bất thường trong mạng nội bộ.</p>
-        <p><strong>Thực hiện:</strong> Dựng lab ảo hóa gồm máy chủ Ubuntu và máy trạm Kali Linux trên VirtualBox; sử dụng Nmap thực hiện các kịch bản quét TCP SYN/Connect và dùng Wireshark lọc, phân tích cờ TCP để nhận diện.</p>
-        <a href="labs/lab-wireshark.html" class="read-more">Xem chi tiết bài Lab & Hình ảnh →</a>
-      </div>
+    <div class="content">
 
-      <div class="card">
-        <div class="card-header">
-          <h3>Thiết kế hạ tầng mạng doanh nghiệp vừa và nhỏ</h3>
-          <span class="tag">Cisco Packet Tracer • VLAN • ACL</span>
-        </div>
-        <p><strong>Mục tiêu:</strong> Phân tách mạng nội bộ theo phòng ban và kiểm soát luồng truy cập giữa các vùng mạng.</p>
-        <p><strong>Thực hiện:</strong> Cấu hình chia VLAN trên Switch, định tuyến Inter-VLAN trên Router và thiết lập danh sách kiểm soát truy cập (Access Control List) chặn truy cập trái phép.</p>
-        <a href="labs/lab-cisco-vlan.html" class="read-more">Xem sơ đồ & Cấu hình →</a>
-      </div>
-    </section>
+      <!-- ================= MENU ================= -->
+      <header class="nav">
+        <nav aria-label="Điều hướng chính">
+          <a href="#top">&gt;trang chủ</a>
+          <a href="#gioi-thieu">&gt;giới thiệu</a>
+          <a href="#ky-nang">&gt;kỹ năng</a>
+          <a href="#du-an">&gt;dự án</a>
+          <a href="#hoc-van">&gt;học vấn</a>
+          <a href="#lien-he">&gt;liên hệ</a>
+        </nav>
+      </header>
 
-    <!-- 5. HOẠT ĐỘNG & CTF -->
-    <section>
-      <h2>Hoạt động chuyên môn & CTF</h2>
-      <ul>
-        <li><strong>Câu lạc bộ An ninh mạng EPU:</strong> Thành viên tham gia sinh hoạt chuyên đề, thực hành lab mạng và bảo mật hệ thống.</li>
-        <li><strong>Thực hành CTF (Capture The Flag):</strong> Luyện tập giải các thử thách về Linux (OverTheWire Bandit), Network Forensics và dịch ngược cơ bản (ASIS CTF, CSCV).</li>
-      </ul>
-    </section>
+      <main>
 
-    <footer>
-      <p>Cập nhật lần cuối: 12/2026 • Lưu trữ trên GitHub Pages</p>
-    </footer>
+        <!-- ================= HERO ================= -->
+        <section class="hero" id="top">
+          <!--
+            Ảnh đại diện: đặt file avatar.png (hoặc đổi tên bên dưới) cùng thư mục với index.html.
+            Nếu chưa có ảnh, trang sẽ hiện chữ viết tắt trong thẻ <span>.
+          -->
+          <div class="avatar">
+            <span>HT</span>
+            <img src="avatar.png" alt="Ảnh đại diện" onerror="this.remove()">
+          </div>
+
+          <h1>Họ và Tên</h1>
+          <p class="role">Sinh viên Công nghệ thông tin</p>
+          <p class="tagline">Viết một hai câu ngắn về bạn: bạn đang học gì, thích làm gì và đang tìm kiếm điều gì.</p>
+
+          <div class="socials">
+            <a href="https://github.com/doducloc2007" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+            </a>
+            <a href="https://facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H7.9v3h2.6V21h3z"/></svg>
+            </a>
+            <a href="mailto:email.cua.ban@gmail.com" aria-label="Gửi email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+            </a>
+          </div>
+
+          <a class="btn" href="#du-an">Xem dự án</a>
+        </section>
+
+        <!-- ================= GIỚI THIỆU ================= -->
+        <section class="section" id="gioi-thieu">
+          <h2 class="section-title">&gt;giới thiệu</h2>
+          <div class="about">
+            <div class="about-text">
+              <p>Xin chào, mình là Họ và Tên, hiện đang học ngành Công nghệ thông tin. Mình thích tìm hiểu cách hệ thống vận hành, từ lập trình đến an toàn thông tin.</p>
+              <p>Ngoài giờ học, mình tham gia các câu lạc bộ, làm dự án cá nhân và luyện kỹ năng qua các cuộc thi. Hãy thay đoạn này bằng câu chuyện của riêng bạn.</p>
+            </div>
+            <dl class="facts">
+              <div><dt>Họ tên</dt><dd>Họ và Tên</dd></div>
+              <div><dt>Ngành học</dt><dd>Công nghệ thông tin</dd></div>
+              <div><dt>Trường</dt><dd>Tên trường của bạn</dd></div>
+              <div><dt>Địa điểm</dt><dd>Hà Nội, Việt Nam</dd></div>
+              <div><dt>Email</dt><dd>email.cua.ban@gmail.com</dd></div>
+            </dl>
+          </div>
+        </section>
+
+        <!-- ================= KỸ NĂNG ================= -->
+        <!-- Mức độ: sửa --lv từ 1 đến 10 -->
+        <section class="section" id="ky-nang">
+          <h2 class="section-title">&gt;kỹ năng</h2>
+          <div class="skills">
+
+            <div class="skill-group">
+              <h3>Lập trình</h3>
+              <div class="skill"><span>Python</span><div class="bar" style="--lv:7"></div></div>
+              <div class="skill"><span>HTML / CSS</span><div class="bar" style="--lv:7"></div></div>
+              <div class="skill"><span>JavaScript</span><div class="bar" style="--lv:5"></div></div>
+              <div class="skill"><span>C / C++</span><div class="bar" style="--lv:5"></div></div>
+            </div>
+
+            <div class="skill-group">
+              <h3>Công cụ</h3>
+              <div class="skill"><span>Git &amp; GitHub</span><div class="bar" style="--lv:6"></div></div>
+              <div class="skill"><span>Linux</span><div class="bar" style="--lv:5"></div></div>
+              <div class="skill"><span>VS Code</span><div class="bar" style="--lv:8"></div></div>
+            </div>
+
+            <div class="skill-group">
+              <h3>Kỹ năng mềm</h3>
+              <div class="skill"><span>Làm việc nhóm</span><div class="bar" style="--lv:8"></div></div>
+              <div class="skill"><span>Tự học</span><div class="bar" style="--lv:9"></div></div>
+              <div class="skill"><span>Tiếng Anh đọc hiểu</span><div class="bar" style="--lv:6"></div></div>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- ================= DỰ ÁN ================= -->
+        <section class="section" id="du-an">
+          <h2 class="section-title">&gt;dự án</h2>
+          <div class="projects">
+
+            <article class="win">
+              <div class="win-bar"><i></i><i></i><i></i><span>du-an-1</span></div>
+              <div class="win-body">
+                <h3>Tên dự án thứ nhất</h3>
+                <p>Mô tả ngắn: dự án làm gì, bạn dùng công nghệ nào và bạn phụ trách phần nào.</p>
+                <ul class="tags"><li>Python</li><li>Tkinter</li></ul>
+                <a href="https://github.com/doducloc2007" target="_blank" rel="noopener">Xem mã nguồn</a>
+              </div>
+            </article>
+
+            <article class="win">
+              <div class="win-bar"><i></i><i></i><i></i><span>du-an-2</span></div>
+              <div class="win-body">
+                <h3>Tên dự án thứ hai</h3>
+                <p>Mô tả ngắn: nêu kết quả cụ thể nếu có, ví dụ số người dùng, giải thưởng hoặc bài học rút ra.</p>
+                <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+                <a href="https://github.com/doducloc2007" target="_blank" rel="noopener">Xem mã nguồn</a>
+              </div>
+            </article>
+
+            <article class="win">
+              <div class="win-bar"><i></i><i></i><i></i><span>du-an-3</span></div>
+              <div class="win-body">
+                <h3>Tên dự án thứ ba</h3>
+                <p>Mô tả ngắn: bạn có thể thêm bao nhiêu dự án tùy ý bằng cách sao chép nguyên khối này.</p>
+                <ul class="tags"><li>Linux</li><li>Bash</li></ul>
+                <a href="https://github.com/doducloc2007" target="_blank" rel="noopener">Xem mã nguồn</a>
+              </div>
+            </article>
+
+          </div>
+        </section>
+
+        <!-- ================= HỌC VẤN & HOẠT ĐỘNG ================= -->
+        <section class="section" id="hoc-van">
+          <h2 class="section-title">&gt;học vấn &amp; hoạt động</h2>
+          <ol class="timeline">
+            <li>
+              <time>2024 - nay</time>
+              <h3>Sinh viên ngành Công nghệ thông tin</h3>
+              <p>Tên trường của bạn. Ghi thêm điểm nổi bật: học bổng, môn yêu thích, đồ án.</p>
+            </li>
+            <li>
+              <time>2025 - nay</time>
+              <h3>Thành viên câu lạc bộ</h3>
+              <p>Tên câu lạc bộ. Mô tả vai trò và những việc bạn đã làm.</p>
+            </li>
+            <li>
+              <time>2025</time>
+              <h3>Tham gia cuộc thi / sự kiện</h3>
+              <p>Tên cuộc thi, thành tích hoặc điều bạn học được.</p>
+            </li>
+          </ol>
+        </section>
+
+        <!-- ================= LIÊN HỆ ================= -->
+        <section class="section contact" id="lien-he">
+          <h2 class="section-title">&gt;liên hệ</h2>
+          <p>Bạn muốn hợp tác, hỏi thêm về dự án hoặc đơn giản là làm quen? Cứ nhắn cho mình.</p>
+          <div class="socials">
+            <a href="https://github.com/doducloc2007" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0 0 16 8c0-4.42-3.58-8-8-8z"/></svg>
+            </a>
+            <a href="https://facebook.com/" target="_blank" rel="noopener" aria-label="Facebook">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.5-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.8 1.4-3.8 3.9v2.3H7.9v3h2.6V21h3z"/></svg>
+            </a>
+            <a href="mailto:email.cua.ban@gmail.com" aria-label="Gửi email">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 7 8.5 6 8.5-6"/></svg>
+            </a>
+          </div>
+          <a class="mail-link" href="mailto:email.cua.ban@gmail.com">email.cua.ban@gmail.com</a>
+        </section>
+
+      </main>
+
+      <footer class="footer">
+        <p>© 2026 Họ và Tên. Làm bằng HTML, CSS và JavaScript thuần.</p>
+      </footer>
+
+    </div>
   </div>
+
+  <script src="script.js"></script>
 </body>
 </html>
